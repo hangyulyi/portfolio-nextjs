@@ -1,39 +1,49 @@
 {
-    "title": "Hangyul Yi | Portfolio",
-    "description": "Welcome to Hangyul Yi's Portfolio Website",
-    
-    "name": "Hangyul Yi",
-
-    "Index": {
-        "title": "Hello world!"
-    },
-    "AppLayout": {
-        "home": "Home",
-        "projects": "Projects",
-        "contact": "Contact"
-    },
-    "LocaleSwitcher": {
-        "kr": "Korean",
-        "en": "English",
-        "label": "Language"
-    },
-    "Typed": {
-        "home": "Greetings"
-    },
-    "Contact": {
-        "name": "Name",
-        "email": "Email",
-        "message": "Message",
-        "title": "Contact Me",
-        "title_blurb": "You can message me with the form below! Please hesitate to reach out :]",
-        "messageSent": "Message sent!",
-        "messageError": "Error sending message",
-        "spamError": "Your message has been flagged as spam and will not be sent. If you don't think it's spam, the website thinks otherwise"
-    },
-    "Projects": {
-        "title": "Projects"
-    },
-    "ButtonOne": {
-        "contactSubmit": "Send message"
+  "title": "Hangyul Yi | Portfolio",
+  "description": "Welcome to Hangyul Yi's portfolio website",
+  "name": "Hangyul Yi",
+  "AppLayout": { "home": "Home", "projects": "Projects", "skipToContent": "Skip to content", "openMenu": "Open navigation menu", "closeMenu": "Close navigation menu", "scrollToTop": "Scroll to top" },
+  "LocaleSwitcher": {
+    "kr": "Korean", "en": "English", "label": "Language",
+    "switchToKorean": "Switch to Korean", "switchToEnglish": "Switch to English"
+  },
+  "Home": {
+    "eyebrow": "Portfolio",
+    "title": "Hello, I'm Hangyul.",
+    "description": "Software engineering student building useful web experiences, tools, and interactive systems.",
+    "viewProjects": "View projects", "viewResume": "View resume", "featured": "Featured project",
+    "webDevelopment": "Web development", "webDevelopmentDescription": "Responsive interfaces, full-stack features, and accessible UI.",
+    "problemSolving": "Problem solving", "problemSolvingDescription": "Projects shaped by experimentation, iteration, and clear systems.",
+    "selectedWork": "Selected work", "selectedWorkDescription": "Browse the projects page for live demos, source code, and details."
+  },
+  "Monitor": {
+    "about": "About me", "skills": "My skills", "github": "GitHub", "linkedin": "LinkedIn", "resume": "Resume",
+    "aboutTitle": "About me", "aboutRole": "Software Engineering Student", "closeAbout": "Close about window", "minimizeAbout": "Minimize about window", "closeSkills": "Close skills window", "minimizeSkills": "Minimize skills window",
+    "aboutParagraphs": [
+      "I'm a Software Engineering student at the University of Calgary, graduating in 2027.",
+      "I build useful software across the stack, from responsive web interfaces to .NET services and cloud workflows.",
+      "I also explore embedded hardware, XR, and machine learning—turning unfamiliar problems into clear, reliable experiences."
+    ],
+    "skillsTitle": "Tools I've worked with",
+    "skillGroups": { "languages": "Core languages", "web": "Web & application development", "cloud": "Cloud & automation", "interactive": "Interactive systems", "design": "Design" }
+  },
+  "Projects": {
+    "title": "Projects",
+    "intro": "A selection of web, software, and machine learning projects I've built or contributed to.",
+    "searchLabel": "Search or filter projects", "searchPlaceholder": "Search by name, tool, or year...",
+    "type": "Type", "technology": "Technology", "filterByType": "Filter by project type", "filterByTechnology": "Filter by technology", "all": "All", "showing": "Showing {count} of {total} projects",
+    "categoryLabels": { "Web": "Web", "Machine learning": "Machine learning", "XR & hardware": "XR & hardware", "Systems": "Systems" },
+    "noResults": "No projects match those filters.", "clearFilters": "Clear filters", "details": "View details",
+    "source": "Source", "liveDemo": "Live demo", "overview": "Overview", "technologies": "Technologies", "backToProjects": "Back to projects", "previewComingSoon": "Project preview coming soon",
+    "items": {
+      "biomod-wiki": { "name": "BIOMOD 2024 Wiki", "description": "Assisted the BIOMOD team at BMERIT with an interactive wiki featuring animated navigation, browser-based .pdb viewing with 3Dmol.js, an image carousel, and more." },
+      "portfolio": { "name": "Portfolio Website", "description": "A responsive Next.js portfolio using TailwindCSS, TypeScript, and next-intl for English and Korean localization." },
+      "flower-classifier": { "name": "Flower Image Classifier", "description": "Built a PyTorch image classifier using a dataset of 10,000 flower images, customizable argparse training options, and Matplotlib/Seaborn visualizations." },
+      "bmerit": { "name": "BMERIT Website & Newsletter", "description": "Led web development for the BMERIT student club, maintaining its Next.js and TailwindCSS website, designing responsive interfaces, and creating developer documentation." },
+      "ottertype": { "name": "ottertype", "description": "A playful typing-test app inspired by MonkeyType, with an otter theme and a focused typing experience." },
+      "vms": { "name": "Victim Management System", "description": "A software engineering project focused on object-oriented design, testing, documentation, UML diagrams, and user documentation." },
+      "ucxr-headset-application": { "name": "UCXR Headset Application", "description": "Developing interactive gameplay systems in Unity using C# for a custom XR headset, including Ultraleap hand tracking for 3D UI interaction." }
     }
+  },
+  "Footer": { "copyright": "© {year} {name}" }
 }

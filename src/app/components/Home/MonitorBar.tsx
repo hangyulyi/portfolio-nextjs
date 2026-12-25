@@ -10,9 +10,10 @@ import MonitorBarItem from "./MonitorBarItem";
 interface MonitorBarProps {
     onItemClick: (name: string) => void;
     minimizedPage: string | null;
+    labels: Record<string, string>;
 }
 
-const MonitorBar: React.FC<MonitorBarProps> = ({ onItemClick, minimizedPage }) => {
+const MonitorBar: React.FC<MonitorBarProps> = ({ onItemClick, minimizedPage, labels }) => {
     const [hoveredIndex, setHoveredIndex] = useState<number | null>(null)
 
     const handleMouseEnter = (index: number) => {
@@ -24,18 +25,18 @@ const MonitorBar: React.FC<MonitorBarProps> = ({ onItemClick, minimizedPage }) =
     }
 
     return(
-        <div className="backdrop-blur-md flex items-center">
-            <div className="rounded-[12px] h-4/5 w-16 flex flex-col items-center py-2 border-zinc-400 border-solid border">
+        <div className="relative z-30 flex items-center">
+            <div className="flex w-full shrink-0 items-center overflow-x-auto rounded-[12px] border border-zinc-400 px-2 py-2 sm:h-full sm:w-16 sm:flex-col sm:overflow-visible">
 
-                <div className="space-y-3">
+                <div className="flex gap-3 sm:flex-col">
 
                     {/* imitate behavior on macbook toolbar */}
                     {[
-                        { name: 'About me', Icon: IoPerson, color: '#1e3a8a' },
-                        { name: 'My skills', Icon: FaLaptopCode, color: '#334155' },
-                        { name: 'Github', Icon: FaGithubSquare },
-                        { name: 'LinkedIn', Icon: FaLinkedin, color: '#0077B5' },
-                        { name: 'Resume', Icon: MdOutlineFileDownload },
+                        { key: 'about', page: 'AboutMePage', Icon: IoPerson, color: '#1e3a8a' },
+                        { key: 'skills', page: 'MySkillsPage', Icon: FaLaptopCode, color: '#334155' },
+                        { key: 'github', page: '', Icon: FaGithubSquare },
+                        { key: 'linkedin', page: '', Icon: FaLinkedin, color: '#0077B5' },
+                        { key: 'resume', page: '', Icon: MdOutlineFileDownload },
 
                     ].map((item, index) => {
                         let scaleClass = 'scale-100';
@@ -51,13 +52,13 @@ const MonitorBar: React.FC<MonitorBarProps> = ({ onItemClick, minimizedPage }) =
                                 className="relative"
                             >
                                 <MonitorBarItem 
-                                    name={item.name}
+                                    name={labels[item.key]}
                                     Icon={item.Icon}
                                     color={item.color}
                                     scaleClass={scaleClass}
                                     isHovered={hoveredIndex === index}
-                                    onClick={() => onItemClick(item.name)}
-                                    isMinimized={minimizedPage === item.name}
+                                    onClick={() => onItemClick(item.key)}
+                                    isMinimized={minimizedPage === item.page}
                                 />
                             </div>
                         )

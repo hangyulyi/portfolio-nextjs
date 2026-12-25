@@ -1,38 +1,48 @@
 {
-    "title": "이한결 | 포트폴리오",
-    "description": "환영합니당",
-    "name": "이한결",
-
-    "Index": {
-        "title": "안녕하세요!"
-    },
-    "AppLayout": {
-        "home": "홈",
-        "projects": "프로젝트",
-        "contact": "연락"
-    },
-    "LocaleSwitcher": {
-        "kr": "한국어",
-        "en": "영어",
-        "label": "언어"
-    },
-    "Typed": {
-        "home": "안녕하세요!"
-    },
-    "Contact": {
-        "name": "성함",
-        "email": "이메일",
-        "message": "메시지",
-        "title": "문의 사항",
-        "title_blurb": "연락은 아래 양식으로 편하게 주세요!",
-        "messageSent": "메시지 전송됐습니다!",
-        "messageError": "메시지 전송 오류"
-    },
-    "Projects": {
-        "title": "프로젝트"
-        
-    },
-    "ButtonOne": {
-        "contactSubmit": "메시지 보내기"
+  "title": "이한결 | 포트폴리오",
+  "description": "이한결의 포트폴리오 웹사이트입니다",
+  "name": "이한결",
+  "AppLayout": { "home": "홈", "projects": "프로젝트", "skipToContent": "본문으로 건너뛰기", "openMenu": "내비게이션 메뉴 열기", "closeMenu": "내비게이션 메뉴 닫기", "scrollToTop": "맨 위로 이동" },
+  "LocaleSwitcher": {
+    "kr": "한국어", "en": "영어", "label": "언어",
+    "switchToKorean": "한국어로 전환", "switchToEnglish": "영어로 전환"
+  },
+  "Home": {
+    "eyebrow": "포트폴리오", "title": "안녕하세요, 한결입니다.",
+    "description": "유용한 도구와 세심한 웹 경험을 만드는 소프트웨어 엔지니어링 학생입니다.",
+    "viewProjects": "프로젝트 보기", "viewResume": "이력서 보기", "featured": "주요 프로젝트",
+    "webDevelopment": "웹 개발", "webDevelopmentDescription": "반응형 인터페이스, 풀스택 기능, 접근성을 고려한 UI를 만듭니다.",
+    "problemSolving": "문제 해결", "problemSolvingDescription": "실험과 반복, 명확한 시스템 설계를 통해 프로젝트를 발전시킵니다.",
+    "selectedWork": "대표 작업", "selectedWorkDescription": "프로젝트 페이지에서 데모, 소스 코드, 자세한 내용을 확인할 수 있습니다."
+  },
+  "Monitor": {
+    "about": "소개", "skills": "기술", "github": "GitHub", "linkedin": "LinkedIn", "resume": "이력서",
+    "aboutTitle": "소개", "aboutRole": "소프트웨어 엔지니어링 학생", "closeAbout": "소개 창 닫기", "minimizeAbout": "소개 창 최소화", "closeSkills": "기술 창 닫기", "minimizeSkills": "기술 창 최소화",
+    "aboutParagraphs": [
+      "안녕하세요! 저는 2027년 졸업 예정인 캘거리 대학교 소프트웨어 엔지니어링 학생입니다.",
+      "반응형 웹 인터페이스부터 .NET 데이터 파이프라인과 클라우드 워크플로까지 다양한 시스템을 만드는 것을 좋아합니다.",
+      "웹 개발 외에도 임베디드 하드웨어, XR 인터랙션, 머신러닝 프로젝트를 경험하고 있습니다. 복잡한 기술 문제를 안정적이고 이해하기 쉬운 경험으로 바꾸는 것을 좋아합니다.",
+      "프로젝트 페이지에서 작업물을, 기술 창에서 사용해 본 도구를 확인해 보세요."
+    ],
+    "skillsTitle": "사용해 본 도구",
+    "skillGroups": { "languages": "주요 언어", "web": "웹 및 애플리케이션 개발", "cloud": "클라우드 및 자동화", "interactive": "인터랙티브 시스템", "design": "디자인" }
+  },
+  "Projects": {
+    "title": "프로젝트", "intro": "직접 만들거나 참여한 웹, 소프트웨어, 머신러닝 프로젝트입니다.",
+    "searchLabel": "프로젝트 검색 및 필터", "searchPlaceholder": "이름, 기술, 연도로 검색...",
+    "type": "유형", "technology": "기술", "filterByType": "프로젝트 유형 필터", "filterByTechnology": "사용 기술 필터", "all": "전체", "showing": "전체 {total}개 중 {count}개 표시",
+    "categoryLabels": { "Web": "웹", "Machine learning": "머신러닝", "XR & hardware": "XR 및 하드웨어", "Systems": "시스템" },
+    "noResults": "조건에 맞는 프로젝트가 없습니다.", "clearFilters": "필터 지우기", "details": "자세히 보기",
+    "source": "소스 코드", "liveDemo": "라이브 데모", "overview": "개요", "technologies": "사용 기술", "backToProjects": "프로젝트로 돌아가기", "previewComingSoon": "프로젝트 미리보기 준비 중",
+    "items": {
+      "biomod-wiki": { "name": "BIOMOD 2024 위키", "description": "애니메이션 내비게이션, 브라우저에서 .pdb 파일을 보는 3Dmol.js 기능, 이미지 캐러셀 등을 포함한 인터랙티브 위키 제작을 지원했습니다." },
+      "portfolio": { "name": "포트폴리오 웹사이트", "description": "TailwindCSS, TypeScript, next-intl을 활용한 반응형 Next.js 포트폴리오입니다." },
+      "flower-classifier": { "name": "꽃 이미지 분류기", "description": "10,000개의 꽃 이미지를 활용한 PyTorch 분류기와 argparse 기반 학습 옵션, Matplotlib/Seaborn 시각화를 구현했습니다." },
+      "bmerit": { "name": "BMERIT 웹사이트 및 뉴스레터", "description": "BMERIT 학생 클럽의 Next.js와 TailwindCSS 웹사이트를 개발하고 유지보수했으며, 반응형 인터페이스와 개발자 문서를 만들었습니다." },
+      "ottertype": { "name": "ottertype", "description": "MonkeyType에서 영감을 받은 타자 연습 앱으로, 수달 테마와 집중된 타이핑 경험을 제공합니다." },
+      "vms": { "name": "피해자 관리 시스템", "description": "객체지향 설계, 테스트, 문서화, UML 다이어그램, 사용자 문서를 중심으로 진행한 소프트웨어 엔지니어링 프로젝트입니다." },
+      "ucxr-headset-application": { "name": "UCXR 헤드셋 애플리케이션", "description": "커스텀 XR 헤드셋을 위한 Unity/C# 인터랙티브 시스템과 Ultraleap 기반 3D UI 손동작 인터랙션을 개발하고 있습니다." }
     }
+  },
+  "Footer": { "copyright": "© {year} {name}" }
 }

@@ -6,11 +6,170 @@ html,
 body,
 :root {
   height: 100%;
-  background-color: #f2f0ef;
+  --color-off-white: 242 240 239;
+  --color-primary: 0 123 255;
+  --color-accent: 253 165 33;
+  --color-ink: 3 48 67;
+  --color-surface-dark: 3 48 67;
+  background-color: rgb(var(--color-off-white));
+}
+
+html.dark {
+  --color-off-white: 11 18 25;
+  --color-primary: 253 165 33;
+  --color-accent: 0 123 255;
+  --color-ink: 241 245 249;
+  --color-surface-dark: 38 55 68;
+  color-scheme: dark;
+}
+
+html.dark,
+html.dark body,
+html.dark main {
+  background-color: #0b1219 !important;
+}
+
+body {
+  line-height: 1.6;
+  font-family: Arial, "Noto Sans KR", sans-serif;
+  background-color: rgb(var(--color-off-white));
+  color: rgb(var(--color-ink));
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+@font-face {
+  font-family: "CutePixel";
+  src: url('/assets/fonts/CutePixel.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "neodgm";
+  src: url('/assets/fonts/neodgm.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
 }
 
 
 /* Icon hover on MySkillsPage */
 .icon-hover {
-  @apply hover:text-yellow transition-colors duration-200;
+  @apply hover:text-accent transition-colors duration-200;
+}
+
+.pixel-heading {
+  @apply font-cutepixel tracking-wide;
+}
+
+/* Shared dark surfaces for the existing utility classes used throughout the UI. */
+html.dark .bg-slate-100 {
+  background-color: #1e2f3d !important;
+}
+
+html.dark .bg-slate-50 {
+  background-color: #172733 !important;
+}
+
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+  color: #d4dee5 !important;
+}
+
+html.dark .text-slate-500 {
+  color: #aebdc8 !important;
+}
+
+html.dark .text-black {
+  color: #f8fafc !important;
+}
+
+html.dark .text-ink {
+  color: #f1f5f9 !important;
+}
+
+/* Primary UI accents become orange/gold in dark mode. */
+html.dark .text-primary {
+  color: #fda521 !important;
+}
+
+html.dark .bg-primary {
+  background-color: #fda521 !important;
+}
+
+html.dark .border-primary {
+  border-color: #fda521 !important;
+}
+
+html.dark .hover\:text-primary:hover {
+  color: #fda521 !important;
+}
+
+html.dark .hover\:border-primary:hover {
+  border-color: #fda521 !important;
+}
+
+html.dark .border-slate-200,
+html.dark .border-slate-300 {
+  border-color: #405463 !important;
+}
+
+html.dark .placeholder\:text-slate-500::placeholder {
+  color: #aebdc8 !important;
+}
+
+/* Explicit interaction colors keep light and dark hover states visibly distinct. */
+.project-filter[aria-pressed="true"] {
+  background-color: #007bff !important;
+  color: #ffffff !important;
+}
+
+.project-filter:not([aria-pressed="true"]):hover {
+  background-color: #fda521 !important;
+  color: #033043 !important;
+}
+
+.project-card:hover {
+  border-color: #fda521 !important;
+}
+
+html.dark .project-filter[aria-pressed="true"] {
+  background-color: #fda521 !important;
+  color: #033043 !important;
+}
+
+html.dark .project-filter:not([aria-pressed="true"]):hover {
+  background-color: #007bff !important;
+  color: #ffffff !important;
+}
+
+html.dark .project-card:hover {
+  border-color: #007bff !important;
+}
+
+html.dark .homepage-cta:hover {
+  background-color: #007bff !important;
+  border-color: #007bff !important;
+  color: #ffffff !important;
+}
+
+/* Keep Korean copy readable when the decorative pixel font lacks Hangul glyphs. */
+html[lang="kr"] body {
+  font-family: "Malgun Gothic", "Noto Sans KR", Arial, sans-serif;
+}
+
+html[lang="kr"] .pixel-heading {
+  font-family: "Malgun Gothic", "Noto Sans KR", Arial, sans-serif;
+  letter-spacing: normal;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
