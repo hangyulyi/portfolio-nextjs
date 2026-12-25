@@ -3,7 +3,7 @@
 import { useState, useEffect, useTransition } from 'react';
 import Image from 'next/image'
 import { useLocale, useTranslations } from 'next-intl';
-import { setUserLocale } from '@/services/locale';
+import { setUserLocale } from '@/i18n/locale';
 import { Locale } from '@/config';
 
 export default function LocaleSwitcher() {
@@ -34,12 +34,14 @@ export default function LocaleSwitcher() {
   return (
     <div >
       <button
+        type="button"
         onClick={handleClick}
-        className={`transition-transform transform hover:translate-y-[2px] hover:shadow-lg rounded-md ${isPending ? 'pointer-events-none opacity-60' : ''}`}
+        aria-label={locale === 'en' ? t('switchToKorean') : t('switchToEnglish')}
+        className={`rounded-md transition-transform hover:translate-y-[2px] hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${isPending ? 'pointer-events-none opacity-60' : ''}`}
       >
         <Image  
             src={currentIconSrc} 
-            alt={currentLocale === 'en' ? 'US Flag' : 'KR Flag'} 
+            alt=""
             width={50}
             height={50}
             className='w-8 h-6 rounded-md' />

@@ -2,7 +2,6 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
@@ -11,13 +10,11 @@ const config: Config = {
     extend: {
       colors: {
         
-        'off-white': '#f2f0ef',
-        'exwhite': 'e9e3d5',
-        // 'green': '#0a7273',
-        // 'green': '#0a3e73',
-        'green' : '#007bff',
-        'yellow': '#fda521',
-        'midnight': '#033043',
+        'off-white': 'rgb(var(--color-off-white) / <alpha-value>)',
+        'primary': 'rgb(var(--color-primary) / <alpha-value>)',
+        'accent': 'rgb(var(--color-accent) / <alpha-value>)',
+        'ink': 'rgb(var(--color-ink) / <alpha-value>)',
+        'surface-dark': 'rgb(var(--color-surface-dark) / <alpha-value>)',
       },
       boxShadow: {
         bold_r: "10px 10px",

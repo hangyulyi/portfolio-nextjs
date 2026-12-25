@@ -10,13 +10,12 @@ export interface MonitorBarItemProps {
     isMinimized?: boolean;
 }
 
-const MonitorBarItem: React.FC<MonitorBarItemProps> = ({ name, isHovered, scaleClass, onClick, Icon, color='black', isMinimized=false }) => {
+const MonitorBarItem: React.FC<MonitorBarItemProps> = ({ name, isHovered, scaleClass, onClick, Icon, color = 'black', isMinimized=false }) => {
     return(
-        <div className={`relative w-11 h-11 transition-transform aspect-square flex items-center justify-center ${scaleClass}`}
+        <button type="button" aria-label={name} title={name} className={`group relative z-40 flex h-10 w-10 shrink-0 items-center justify-center transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${scaleClass}`}
             onClick={onClick}
-            style={{ cursor: 'pointer' }}
         >
-            <div className="bg-white rounded-md w-full h-full">
+            <div className="h-full w-full rounded-md bg-white p-1">
                 <Icon size='100%' color={color} />
             </div>
             
@@ -26,13 +25,11 @@ const MonitorBarItem: React.FC<MonitorBarItemProps> = ({ name, isHovered, scaleC
                 />
             )}
 
-            {isHovered && (
-                <div className="absolute left-full ml-3 px-2 py-1 bg-gray-200 rounded whitespace-nowrap">
+            <div role="tooltip" className={`pointer-events-none absolute left-full top-1/2 z-[100] ml-3 -translate-y-1/2 rounded border border-ink/20 bg-[#f2f0ef] px-3 py-1.5 text-sm font-semibold whitespace-nowrap text-ink shadow-lg transition-opacity dark:bg-[#263744] dark:text-slate-100 ${isHovered ? 'opacity-100' : 'opacity-0 group-focus-visible:opacity-100'}`}>
                     {name}
-                </div>
-            )}
+            </div>
             
-        </div>
+        </button>
     )
 }
 

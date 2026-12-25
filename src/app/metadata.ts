@@ -10,16 +10,8 @@ export async function getMetadata() {
       description: messages['description'] || 'Portfolio website',
       icons: {
           icon: [
-            {
-              media: '(prefers-color-scheme: light)',
-              url: '/favicon-light.ico',
-              href: '/favicon-light.ico',
-            },
-            {
-              media: '(prefers-color-scheme: dark)',
-              url: '/favicon-dark.ico',
-              href: '/favicon-dark.ico',
-            },
+            { url: '/favicon-light.ico', media: '(prefers-color-scheme: light)' },
+            { url: '/favicon-dark.ico', media: '(prefers-color-scheme: dark)' }
           ]
         }
     }

@@ -1,6 +1,5 @@
 // dynamic routing for projects (component for cards?)
 import React from 'react'
-import Link from 'next/link'
 
 import ProjectsCard from './ProjectsCard'
 import { Project } from "../../projects/Project"
@@ -14,11 +13,12 @@ const ProjectsList: React.FC<ProjectsListProps> = ({ projects }) => {
         return <div>No projects found</div>
     }
 
+    const sortedProjects = [...projects].sort((a, b) => (b.year ?? -Infinity) - (a.year ?? -Infinity));
+
     return (
-        <div className='grid gap-6 max-w-7xl px-4 sm:px-6 lg:px-8 mx-auto grid-cols-1'>
-            {projects.map((project: Project) => (
-                
-                <div key={project.id} className='w-full p-2'>
+        <div className='mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:grid-cols-2'>
+            {sortedProjects.map((project: Project) => (
+                <div key={project.id} className='w-full'>
                     <ProjectsCard project={project} />
                 </div>
                 

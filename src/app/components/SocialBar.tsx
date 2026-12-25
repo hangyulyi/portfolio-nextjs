@@ -9,14 +9,18 @@ const SocialBar = () => {
             <a
                 href="https://github.com/hangyulyi"
                 target="_blank"
-                className="hover:text-gray-500"
+                rel="noreferrer"
+                aria-label="GitHub"
+                className="transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
                 <FaGithub size={30} />
             </a>
             <a
                 href="https://www.linkedin.com/in/yihangyul/"
                 target="_blank"
-                className="hover:text-gray-500"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
                 <FaLinkedin size={30} />
             </a>
